@@ -121,7 +121,7 @@ SDA falls while SCL is high: that's the **START**. Then the address byte `0x96` 
 2. Run Synthesis → Implementation → Generate Bitstream.
 3. Program the board from the Hardware Manager.
 
-### On the board
+### Expected behavior on board
 - The display shows the room temperature.
 - Touching the sensor makes the reading go up.
 - `CPU_RESET` resets the design.
